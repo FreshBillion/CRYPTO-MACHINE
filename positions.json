@@ -1,6 +1,6 @@
 {
   "BTC/USDT": {
-    "status": "open",
+    "status": "closed",
     "direction": "SELL",
     "entry": 44652.2,
     "stop_loss": 45321.983,
@@ -13,10 +13,11 @@
     "tp2_hit": false,
     "tp3_hit": false,
     "opened_at": "2026-12-15T09:00:28.812196",
-    "last_checked": "2026-12-15T10:23:00",
+    "last_checked": "2026-12-15T10:25:00",
     "last_signal_candle": null,
     "level": "A",
     "position_size": 0.008958,
-    "risk_dollars": 6
+    "risk_dollars": 6,
+    "closed_reason": "stop_loss"
   }
 }
