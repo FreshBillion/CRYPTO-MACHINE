@@ -1,23 +1,22 @@
 {
   "BTC/USDT": {
-    "status": "closed",
+    "status": "open",
     "direction": "SELL",
-    "entry": 44720.0,
-    "stop_loss": 45284.3559,
-    "tp1": 44155.6441,
-    "tp2": 43591.2883,
-    "tp3": 43026.9324,
+    "entry": 45160.1,
+    "stop_loss": 45684.2344,
+    "tp1": 44635.9656,
+    "tp2": 44111.8312,
+    "tp3": 43587.6969,
     "market_symbol": "BTC/USDT",
     "strategy_name": "ORION",
     "tp1_hit": false,
     "tp2_hit": false,
     "tp3_hit": false,
-    "opened_at": "2026-12-21T14:45:39.096423",
-    "last_checked": "2026-12-21T15:49:00",
+    "opened_at": "2026-12-21T16:00:46.117180",
+    "last_checked": "2026-12-21T16:00:46.117180",
     "last_signal_candle": null,
     "level": "A",
-    "position_size": 0.010632,
-    "risk_dollars": 6,
-    "closed_reason": "stop_loss"
+    "position_size": 0.011447,
+    "risk_dollars": 6
   }
 }
